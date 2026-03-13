@@ -1,0 +1,95 @@
+/* ===== GLOBAL STYLING ===== */
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== GLASS CARD ===== */
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  color: white;
+}
+
+/* ===== FORM INPUT ===== */
+.form-control {
+  border-radius: 10px !important;
+  padding: 10px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 10px rgba(255,255,255,0.4);
+  border-color: #fff;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  border: none;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 0, 100, 0.5);
+}
+
+.btn-success {
+  border-radius: 20px;
+}
+
+.btn-danger {
+  border-radius: 20px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  backdrop-filter: blur(12px);
+  background: rgba(0, 0, 0, 0.6) !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* ===== MENU CARD ===== */
+.menu-card {
+  border: none !important;
+  border-radius: 20px !important;
+  overflow: hidden;
+  transition: 0.3s ease-in-out;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.menu-card img {
+  object-fit: cover;
+}
+
+/* ===== BILLING SECTION ===== */
+.billing-box {
+  background: rgba(255,255,255,0.2);
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+}
+
+/* ===== HEADINGS ===== */
+h3, h4 {
+  font-weight: bold;
+  color: white;
+}

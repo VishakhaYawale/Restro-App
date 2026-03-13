@@ -1,0 +1,33 @@
+.receipt-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.receipt {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  font-family: "Courier New", monospace;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+
+.receipt h3 {
+  margin-bottom: 5px;
+}
+
+.receipt-table {
+  width: 100%;
+  font-size: 14px;
+}
+
+.receipt-table th,
+.receipt-table td {
+  text-align: left;
+  padding: 4px 0;
+}
+
+hr {
+  border-top: 1px dashed #000;
+}
